@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261130-Viper-Room-Live:-BLACKGOLD,-SUMO-CYCO@eventcrawler
+DTSTAMP:20261129T152429Z
+DTSTART:20261130T190000
+DTEND:20261130T235900
+SUMMARY:Live: BLACKGOLD\, SUMO CYCO (Uhrzeit prüfen)
+LOCATION:Viper Room
+DESCRIPTION: Mind Over Matter presents BLACKGOLD 30. November 2026 Viper Room\, Wien  Doors – 19:00 Uhr Sumo Cyco – 20:00 Uhr Blackgold – 21:00 Uhr *** Die Londoner Nu-Metal-Band BLACKGOLD kommt auf ihrer First Euro Headline Tour am 30. November 2026 nach Wien in den Viper Room!  
+URL:https://www.viper-room.at/events/live-blackgold
+END:VEVENT
+END:VCALENDAR

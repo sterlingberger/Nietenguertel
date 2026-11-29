@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261219-Rhiz-SOMETIMES-WE-NEED-HELP@eventcrawler
+DTSTAMP:20261129T152429Z
+DTSTART:20261219T193000
+DTEND:20261219T235900
+SUMMARY:SOMETIMES WE NEED HELP (Uhrzeit prüfen)
+LOCATION:Rhiz
+DESCRIPTION: Datum: 19.12.2026 | Einlass: 19:00 Uhr Beginn: 19:30 | Ende: 21:45 Uhr  A solidarity night in support of @worldxavior's mom\, who is currently undergoing breast cancer treatment in Paraguay and preparing for surgery and recovery. All proceeds will go towards supporting her medical expenses and recovery. If you can't make it\, you can also support through the GoFundMe (link in bio on IG)
+URL:https://rhiz.wien/copilotevent/19-12-2026_sometimes-we-need-help
+END:VEVENT
+END:VCALENDAR
