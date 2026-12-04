@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261214-Szene-ella-stern@eventcrawler
+DTSTAMP:20261204T144056Z
+DTSTART:20261214T193000
+DTEND:20261214T235900
+SUMMARY:ella stern (Uhrzeit prüfen)
+LOCATION:Szene
+DESCRIPTION:Verlegt vom FLUCC in die ((szene)) Wien. Bereits gekaufte Karten behalten ihre Gültigkeit.  Ella Stern beginnt ihren musikalischen Weg als Deutschpop-Liedermacherin in ihrer Heimatstadt Wien nach einer mehrjährigen Musical-Ausbildung in Hamburg. Deutschsprachige Coverversionen internationaler Hits auf Social Media bringen sehr große Resonanz und führen sie beinahe nahtlos weiter zur eigenen Musik. Mit ihrer ersten EP „darf ich bitten?“ im Herbst 2025 und der ersten vollständig ausverkauften\, gleichnamigen Headliner-Tour durch Deutschland und Österreich im Dezember 2025 endet das erste große und sehr erfolgreiche Kapitel.  Am 30.01.2026 begann mit dem Release des Songs „amelie“ nun ein neues. Ella singt aus der Quarterlife-Crisis-Sicht über Themen\, die uns letztlich doch alle betreffen. Sie erzählt die Dinge aber immer aus einem Blickwinkel\, der etwas anders ist als das\, was man gewohnt ist. Ein humoristischer Twist\, eine andere Erzählperspektive und am Ende möchte man bei ihrer Musik auch zu den schwereren Themen immer gerne ein bisschen tanzen.   
+URL:https://szene.wien/events/ella-stern/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261204-Szene-night-of-symphonic-power@eventcrawler
+DTSTAMP:20261204T144056Z
+DTSTART:20261204T183000
+DTEND:20261204T235900
+SUMMARY:night of symphonic power (Uhrzeit prüfen)
+LOCATION:Szene
+DESCRIPTION:NIGHT OF SYMPHONIC POWER vereint vier hochkarätige Bands zu einem intensiven Symphonic-Metal-Abend in der Szene Wien.  Headliner sind Autumn Bride\, die mit düsterer Atmosphäre\, kraftvollen Riffs und der markanten Stimme von Suzy Pointinger für emotionale Tiefe und starke Live-Momente stehen. Als Co-Headliner begeistern die Schweizer von Deep Sun mit epischem Symphonic Metal\, grosser Emotion und der eindrucksvollen Stimme von Debora Lavagnolo. Ergänzt wird das Line-up durch Alia Tempora (Modern Metal trifft elektronische Elemente) sowie der Wiener Band The Crescent’s Call als kraftvolle Eröffnung des Abends.  Ein Konzert voller Energie\, Emotion und symphonischer Wucht. Tickets sichern!   
+URL:https://szene.wien/events/night-of-symphonic-power/
+END:VEVENT
+END:VCALENDAR

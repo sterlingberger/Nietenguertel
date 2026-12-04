@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//EventCrawler//EventCrawler//DE
 BEGIN:VEVENT
 UID:20261204-Arena-ANNA-ABSOLUT-(aut)-+-BLACK-SUNZET-(aut)-+-SCHÖFISCH-&-RUEß-(ger)@eventcrawler
-DTSTAMP:20261203T064841Z
+DTSTAMP:20261204T144056Z
 DTSTART:20261204T190000
 DTEND:20261204T235900
 SUMMARY:ANNA ABSOLUT (aut) + BLACK SUNZET (aut) + SCHÖFISCH & RUEß (ger) (Uhrzeit prüfen)
 LOCATION:Arena
-DESCRIPTION: | Arena Wien - Dreiraum | Album-Release Show  Anna Absolut https://www.instagram.com/anna.absolut  Black SunZet https://www.instagram.com/black_sunzet  Schöfisch & Rueß https://www.schoefischundruess.de/    Vorverkauf Arena Shop € 16 (+ € 1\,60 Fee)  Abendkassa tba. 
+DESCRIPTION: | Arena Wien - Dreiraum | Album-Release Show  19:00 doors 19:50 Schöfisch & Rueß 20:55 Black SunZet  22:00 Anna Absolut  Anna Absolut https://www.instagram.com/anna.absolut  Black SunZet https://www.instagram.com/black_sunzet  Schöfisch & Rueß https://www.schoefischundruess.de/    Vorverkauf Arena Shop € 16 (+ € 1\,60 Fee)  Abendkassa € 20
 URL:https://arena.wien/Home/Programm-Detail/concert-id/48606
 END:VEVENT
 END:VCALENDAR

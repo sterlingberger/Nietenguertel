@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261219-Venster99-Bipolar-Penguins,-BIM,-Verklärungsnot@eventcrawler
+DTSTAMP:20261204T144056Z
+DTSTART:20261219T180000
+DTEND:20261219T235900
+SUMMARY:Bipolar Penguins\, BIM\, Verklärungsnot (Uhrzeit prüfen)
+LOCATION:Venster99
+DESCRIPTION:
+URL:http://Kuku Soli
+END:VEVENT
+END:VCALENDAR
