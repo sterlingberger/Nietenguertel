@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261218-Flucc-100-Jahre-die-Zirkusband@eventcrawler
+DTSTAMP:20261208T180235Z
+DTSTART:20261218T183000
+DTEND:20261218T235900
+SUMMARY:100 Jahre die Zirkusband (Uhrzeit prüfen)
+LOCATION:Flucc
+DESCRIPTION:@WANNE | Einlass: 18:30 Uhr Zirkus-Varieté: 19:30 Uhr Die Zirkusband: 21:00 Uhr DJs bis 06:00 Uhr  more Infos coming soon  
+URL:https://flucc.at/events/MSqF9e-100-jahre-die-zirkusband/
+END:VEVENT
+END:VCALENDAR

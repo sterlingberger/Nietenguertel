@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//EventCrawler//EventCrawler//DE
 BEGIN:VEVENT
-UID:20261209-Flucc-LIVE:-Nenda@eventcrawler
-DTSTAMP:20261207T185727Z
+UID:20261209-Flucc-!-SOLD-OUT-!-LIVE:-Nenda@eventcrawler
+DTSTAMP:20261208T180235Z
 DTSTART:20261209T190000
 DTEND:20261209T235900
-SUMMARY:LIVE: Nenda (Uhrzeit prüfen)
+SUMMARY:! SOLD OUT ! LIVE: Nenda (Uhrzeit prüfen)
 LOCATION:Flucc
 DESCRIPTION:@WANNE | NENDA ist eine Künstlerin aus den Tiroler Alpen. Als Schauspielerin ist sie aus Serien wie The Rising (Sky) & Belgravia: The Next Chapter (MGM+\, Amazon) bekannt. Als Musikerin gewann NENDA diverse Auszeichnungen für ihre selbstproduzierten Musikvideos. Ihre Debutsingle „Mixed Feelings“ toppte die FM4 Jahrescharts 2021. 30\,50€ 
 URL:https://flucc.at/events/Dmqcwi-live-nenda/
