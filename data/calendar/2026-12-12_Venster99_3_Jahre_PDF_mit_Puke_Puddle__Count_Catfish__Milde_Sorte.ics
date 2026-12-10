@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261212-Venster99-3-Jahre-PDF-mit-Puke-Puddle,-Count-Catfish,-Milde-Sorte@eventcrawler
+DTSTAMP:20261210T222052Z
+DTSTART:20261212T180000
+DTEND:20261212T235900
+SUMMARY:3 Jahre PDF mit Puke Puddle\, Count Catfish\, Milde Sorte (Uhrzeit prüfen)
+LOCATION:Venster99
+DESCRIPTION:
+URL:http://Www.Venster99.at
+END:VEVENT
+END:VCALENDAR
