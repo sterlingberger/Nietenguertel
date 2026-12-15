@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270122-Cafe-Carina-RONKATONK-–-Live@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270122T200000
+DTEND:20270122T235900
+SUMMARY:RONKATONK – Live (Uhrzeit prüfen)
+LOCATION:Cafe Carina
+DESCRIPTION:RONKATONK – live  https://www.facebook.com/Ronkatonkband
+URL:https://www.cafe-carina.at/2020/events/ronkatonk-527-984/
+END:VEVENT
+END:VCALENDAR

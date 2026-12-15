@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261217-Cafe-Carina-Feierabend-&-Stopp-//-Wenzel@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20261217T200000
+DTEND:20261217T235900
+SUMMARY:Feierabend & Stopp // Wenzel (Uhrzeit prüfen)
+LOCATION:Cafe Carina
+DESCRIPTION:Feierabend & Stopp // Wenzel Feierabend & Stopp steht für neuen Austropop mit Singer-Songwriter-Charme. Im markanten ostösterreichischen Dialekt erzählen die beiden Musiker von Beziehungen\, Weltsorgen\, dem Älterwerden und den kleinen Unzulänglichkeiten des Alltags. Gitarre\, Bass und zwei markante Stimmen verleihen den Liedern einen direkten\, ungeschliffenen Klang. So entsteht authentische Musik mit rauer Schönheit\, feinem Humor und viel Nähe zum Leben. Gitarre: Arne Feierabend Bass: Dietbert Stopp Netz: https://www.instagram.com/feierabendundstopp/ Wenzel ist ein Singer/Songwriter aus Wien\, der sich durch seine ehrlichen\, ungeschmückten und mitunter provokanten Texte und seine musikalische Vielfalt auszeichnet. Seine vorwiegend deutschsprachigen Texte drehen sich um Verletzlichkeit\, Liebe\, Gesellschaft und soziale Tabus. Mit seiner packenden Bühnenpräsenz werden seine Konzerte zu einem mitreißenden und intimen Erlebnis. linktr.ee/wenzelmusic
+URL:https://www.cafe-carina.at/2020/events/feierabend-stopp-wenzel/
+END:VEVENT
+END:VCALENDAR

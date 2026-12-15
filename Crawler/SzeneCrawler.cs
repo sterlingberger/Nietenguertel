@@ -123,6 +123,8 @@ namespace EventCrawler.Crawler
             // "((fr., 22. mai 2026))"
             raw = raw.Trim('(', ')', ' ').ToLower();
             raw = raw.Replace(".", "");
+            // Seite liefert "januar" statt österreichischem "jänner"
+            raw = Regex.Replace(raw, @"\bjanuar\b", "jänner");
             // de-AT lowercase MonthNames registrieren geht nicht nativ,
             // daher ToTitleCase
             raw = new CultureInfo("de-AT").TextInfo.ToTitleCase(raw);

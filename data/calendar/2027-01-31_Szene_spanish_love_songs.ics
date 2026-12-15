@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270131-Szene-spanish-love-songs@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270131T193000
+DTEND:20270131T235900
+SUMMARY:spanish love songs (Uhrzeit prüfen)
+LOCATION:Szene
+DESCRIPTION:Since 2013\, SPANISH LOVE SONGS have built a fiercely loyal community one cramped club show at a time. This intimate\, powerful connection with their audience is proof that even in an era defined by isolation\, people are still yearning for others to stand beside them in the darkness. That search continues with FUTURE NAUSEA\, the quintet’s fourth LP in which Dylan Slocum’s lyrics chronicle political violence\, climate anxiety\, late-stage capitalism and the quiet ways these existential crises seep into everyday life – and just as critically\, how moments of love\, companionship and shared resilience become the antidote to an increasingly uncertain future. FUTURE NAUSEA follows the release of instant classics Schmaltz (2018)\, Brave Faces Everyone (2020) and No Joy (2023).   
+URL:https://szene.wien/events/spanish-love-songs/
+END:VEVENT
+END:VCALENDAR

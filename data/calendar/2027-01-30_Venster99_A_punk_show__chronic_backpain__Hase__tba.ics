@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270130-Venster99-A-punk-show-(chronic-backpain,-Hase,-tba)@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270130T180000
+DTEND:20270130T235900
+SUMMARY:A punk show (chronic backpain\, Hase\, tba) (Uhrzeit prüfen)
+LOCATION:Venster99
+DESCRIPTION:
+URL:http://venster99.at
+END:VEVENT
+END:VCALENDAR

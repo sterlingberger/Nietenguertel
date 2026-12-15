@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270122-Viper-Room-Live:-DRAGGED-INTO-BLISS---DAY-1@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270122T170000
+DTEND:20270122T235900
+SUMMARY:Live: DRAGGED INTO BLISS - DAY 1 (Uhrzeit prüfen)
+LOCATION:Viper Room
+DESCRIPTION: DRAGGED INTO BLISS Festival 2027  22. + 23. Jänner 2027  Dragged Into Bliss ist ein zweitägiges Clubmusikfestival in Wien. Line-up und weitere Informationen unter dcs.wien/dragged-into-bliss. PSYCHEDELIC ROCK ● NEO PSYCH ● SPACE ROCK ● GARAGE ROCK ● SURF ROCK ● BLUES ROCK ● POST PUNK ● NO WAVE ● NOISE PUNK ● KRAUTROCK ● PROG ROCK ● STONER ● DOOM ● DARK FOLK ● INDUSTRIAL RAVE ● RIOT DRUM & BASS    
+URL:https://www.viper-room.at/events/live-dragged-into-bliss-2027-day-1
+END:VEVENT
+END:VCALENDAR

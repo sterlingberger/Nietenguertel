@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270126-Szene-schulband-der-haizingergasse@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270126T184500
+DTEND:20270126T235900
+SUMMARY:schulband der haizingergasse (Uhrzeit prüfen)
+LOCATION:Szene
+DESCRIPTION:Eine der erfolgreichsten SCHÜLERBANDS im Raum Wien (Gigs u.a. beim VSA / Donauinselfest\, seit 18 Jahren Fixpunkt beim DM-Frauenlauf im Wiener Prater\, immer wieder aktiv bei div. Bezirksfestwochen\, beim Friedenslauf am Rathausplatz\, Auftritte sogar in der Jugendstrafanstalt Gerasdorf\, div. CD-Produktionen etc.) stellt ihr neues Programm vor: Exzellent gespielte Cover-Versions quer durch verschiedenste Musikstile werden von (ganz) jungen Talenten präsentiert. Nicht nur Fans sind von der Qualität der Band begeistert\, auch Profis staunen jedes Mal aufs Neue. Musikstil: Pop / Rock / Fusion.   
+URL:https://szene.wien/events/schulband-der-haizingergasse/
+END:VEVENT
+END:VCALENDAR

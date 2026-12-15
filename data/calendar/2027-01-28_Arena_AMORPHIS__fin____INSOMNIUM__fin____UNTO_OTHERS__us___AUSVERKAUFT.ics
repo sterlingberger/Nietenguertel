@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270128-Arena-AMORPHIS-(fin)-+-INSOMNIUM-(fin)-+-UNTO-OTHERS-(us)-*AUSVERKAUFT*@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270128T180000
+DTEND:20270128T235900
+SUMMARY:AMORPHIS (fin) + INSOMNIUM (fin) + UNTO OTHERS (us) *AUSVERKAUFT* (Uhrzeit prüfen)
+LOCATION:Arena
+DESCRIPTION: | Arena Wien - Große Halle | Das Konzert ist ausverkauft!   Borderland Tour 2027  Vorverkauf/Presale Arena Shop € 52\,50 (inkl. Gebühren)
+URL:https://arena.wien/Home/Programm-Detail/concert-id/48559
+END:VEVENT
+END:VCALENDAR

@@ -143,15 +143,20 @@ namespace EventCrawler.Crawler
 
         private DateOnly ParseDate(string raw)
         {
-            // "20 Juni"
-            int year = DateTime.Now.Month >= 10
-                ? DateTime.Now.Year + 1
-                : DateTime.Now.Year;
+            // "20 Juni" – auf der Seite steht kein Jahr
+            var culture = new CultureInfo("de-AT");
+            var today = DateOnly.FromDateTime(DateTime.Today);
 
-            raw = $"{raw} {year}"; // → "20 Juni 2026"
-            raw = new CultureInfo("de-AT").TextInfo.ToTitleCase(raw.ToLower());
+            raw = raw.ToLower();
+            // Seite liefert "januar" statt österreichischem "jänner"
+            raw = Regex.Replace(raw, @"\bjanuar\b", "jänner");
+            raw = culture.TextInfo.ToTitleCase(raw);
 
-            return DateOnly.ParseExact(raw, "d MMMM yyyy", new CultureInfo("de-AT"));
+            // aktuelles Jahr annehmen, ins nächste Jahr schieben, wenn das Datum sonst in der Vergangenheit läge
+            var date = DateOnly.ParseExact($"{raw} {today.Year}", "d MMMM yyyy", culture);
+            if (date < today)
+                date = DateOnly.ParseExact($"{raw} {today.Year + 1}", "d MMMM yyyy", culture);
+            return date;
         }
     }
 }

@@ -30,13 +30,13 @@ namespace EventCrawler
             var dataPath = Path.Combine(AppContext.BaseDirectory, "..", "..", "..", "data");
             var eventsFilePath = Path.Combine(dataPath, "events.json");
             List<Event> existingEvents = [];
+            var today = DateOnly.FromDateTime(DateTime.Today);
             if (File.Exists(eventsFilePath))
             {
                 var content = await File.ReadAllTextAsync(eventsFilePath);
                 if (!string.IsNullOrWhiteSpace(content))
                 {
                     existingEvents = JsonSerializer.Deserialize<List<Event>>(content) ?? [];
-                    var today = DateOnly.FromDateTime(DateTime.Today);
                     existingEvents = existingEvents.Where(e => e.Date >= today).ToList();
                     Console.WriteLine($"events.json bereinigt: {existingEvents.Count} aktuelle events behalten");
                     await File.WriteAllTextAsync(eventsFilePath, JsonSerializer.Serialize(existingEvents, new JsonSerializerOptions { WriteIndented = true }));
@@ -87,11 +87,10 @@ namespace EventCrawler
                 sw.Restart();
             }
 
-            //nur diesen und nächsten monat berücksichtigen
+            //nur diesen und nächsten monat berücksichtigen (jahresübergreifend)
             //könnte man im crawler machen, aber vielleicht will ich das wieder entfernen
-            allEvents.RemoveAll(e => e.Date.Month > DateTime.Now.Month + 1);
-            allEvents.RemoveAll(e => e.Date.Year > DateTime.Now.Year);
-            allEvents.RemoveAll(e => e.Date < DateOnly.FromDateTime(DateTime.Today));
+            var horizon = new DateOnly(today.Year, today.Month, 1).AddMonths(2); // erster tag des übernächsten monats
+            allEvents.RemoveAll(e => e.Date < today || e.Date >= horizon);
 
             sw.Restart();
 

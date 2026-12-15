@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270120-Viper-Room-Live:-TRANSMISSION---The-Sound-Of-Joy-Division@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270120T190000
+DTEND:20270120T235900
+SUMMARY:Live: TRANSMISSION - The Sound Of Joy Division (Uhrzeit prüfen)
+LOCATION:Viper Room
+DESCRIPTION: TRANSMISSION – THE SOUND OF JOY DIVISION  Since 2006\, Transmission have been emulating the live sound of one of the UKs most original and ground breaking post punk bands – Joy Division. They return to Germany and Central Europe in 2027 with the ‚Love Will Tear Us Apart tour‘ with a set list including the best from Unknown Pleasures and Closer plus other iconic classics.   VVK Tickets: Hardtickets ohne Gebühren: Viper Room Vienna (zu Event-Öffnungszeiten) Wiener LP Café (https://www.lp-cafe.wien/) Online: Ticketmaster (zuzügl. Gebühren)  
+URL:https://www.viper-room.at/events/live-transmission-the-sound-of-joy-division-0127
+END:VEVENT
+END:VCALENDAR

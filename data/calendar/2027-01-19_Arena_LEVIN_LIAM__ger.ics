@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270119-Arena-LEVIN-LIAM-(ger)@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270119T190000
+DTEND:20270119T235900
+SUMMARY:LEVIN LIAM (ger) (Uhrzeit prüfen)
+LOCATION:Arena
+DESCRIPTION: | Arena Wien - Große Halle | Levin Liam ist eine der markantesten Stimmen der deutschen Musikszene. Der Hamburger Musiker\, Produzent und Songwriter hat ein Klanguniversum geschaffen\, das vertraut wirkt und doch in keine Schublade passt. Seine Musik bewegt sich jenseits fester Kategorien – zwischen Nostalgie und Gegenwart\, Leichtigkeit und Tiefe. Nach seinem Debütalbum »Gesicht verlieren« und den »Levin Liam Leaks«-EPs folgt nun am 24.04.2026 sein zweites Album »PECH«. Mit diesem Album geht Levin Liam im Januar 2027 auf Tour in Deutschland\, Österreich und der Schweiz.  Live zeigt sich Levin Liam unmittelbar und nahbar. Zwischen leisen\, fast zerbrechlichen Momenten und treibenden Beats entsteht eine Spannung\, die das Publikum von der ersten Sekunde an mitnimmt. Eine Atmosphäre\, die sich wandelt\, aber immer echt bleibt. Levin Liam folgt keinem Trend\, keiner Formel\, keinem Muster. Seine Musik entsteht aus Gefühl\, Intuition und einem kompromisslosen Sinn für Authentizität und genau das macht sie so besonders.
+URL:https://arena.wien/Home/Programm-Detail/concert-id/48515
+END:VEVENT
+END:VCALENDAR

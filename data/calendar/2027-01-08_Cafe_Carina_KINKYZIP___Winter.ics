@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270108-Cafe-Carina-KINKYZIP-+-Winter@eventcrawler
+DTSTAMP:20261215T103224Z
+DTSTART:20270108T200000
+DTEND:20270108T235900
+SUMMARY:KINKYZIP + Winter (Uhrzeit prüfen)
+LOCATION:Cafe Carina
+DESCRIPTION:KINKYZIP + Winter KINKYZIP  – pop for bad decisions.  https://www.instagram.com/kinkyzip.mp3/  Winter  https://www.instagram.com/bestwinter.band/   
+URL:https://www.cafe-carina.at/2020/events/kinkyzip-winter/
+END:VEVENT
+END:VCALENDAR
