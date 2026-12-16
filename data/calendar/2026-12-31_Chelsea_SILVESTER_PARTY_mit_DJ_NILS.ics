@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261231-Chelsea-SILVESTER-PARTY-mit-DJ-NILS@eventcrawler
+DTSTAMP:20261216T021314Z
+DTSTART:20261231T180000
+DTEND:20261231T235900
+SUMMARY:SILVESTER PARTY mit DJ NILS (Uhrzeit prüfen)
+LOCATION:Chelsea
+DESCRIPTION:Dj NILS   Sounds like: Arctic Monkeys\, Wet Leg\, Fountaines DC\, Amyl And The Sniffers\, Last Dinner Party\, Oasis\, Blur\, Die Toten Hosen\, The Strokes\, Die Ärzte\, Pulp\, Green Day\, Foo Fighters\,        Free Entry  Dancefloor  9 till dawn            
+URL:https://www.chelsea.co.at/concerts.php#concert_6839
+END:VEVENT
+END:VCALENDAR

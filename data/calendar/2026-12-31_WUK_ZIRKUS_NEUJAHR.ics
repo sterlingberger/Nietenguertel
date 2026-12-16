@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261231-WUK-ZIRKUS-NEUJAHR@eventcrawler
+DTSTAMP:20261216T021314Z
+DTSTART:20261231T180000
+DTEND:20261231T235900
+SUMMARY:ZIRKUS NEUJAHR (Uhrzeit prüfen)
+LOCATION:WUK
+DESCRIPTION:MUSIK\,  PARTY ZIRKUS NEUJAHR SILVESTERPARTY IM WUK | TIME   Do 31.12.2026\, ab 23 Uhr  PRICE   25€ | 30€ | 35€  PLACE   Foyer  GATE   C | Das WUK lädt gemeinsam mit der Partyreihe SHINE zum Jahreswechsel zu einer Nacht zwischen Clubkultur\, zeitgenössischer Performance und Zirkus ein. | Techno und Electro Funk treffen auf Live-Acts\, künstlerische Performances\, Flying Snacks und unerwartete Begegnungen. Zwischen Tanzfläche und Manege verschwimmen die Grenzen zwischen Publikum und Performance\, zwischen Zuschauen und Mitmachen.  Mal glamourös\, mal völlig absurd. Sieben Stunden zum Tanzen\, Staunen und Glänzen.  Diesmal sind wir alle Teil der Show …  Line-up  NHOAH (DJ)  Lulu Schmidt (Live)  fivesixsevenkate (DJ)  winterladie (Live)  Mary Mae Nightshade (Performance)  Ina Viola (Live)  Iwona Lewicka (Visuals)  STAAB (Lights)  Dress to express whatever is in you.  Mehr ist mehr. Don’t be boring. SHINE! Begrenzte Kapazität. Hol dir noch heute dein Early Bird Ticket!     | 
+URL:https://wuk.at/en/programm/zirkus-neujahr/
+END:VEVENT
+END:VCALENDAR
