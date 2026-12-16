@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270116-Arena-CRAVINGS-(aut)-+-BURGERS-BURGERS-(aut)-+-CURSED-AND-CALLING-(aut)@eventcrawler
+DTSTAMP:20261216T170250Z
+DTSTART:20270116T190000
+DTEND:20270116T235900
+SUMMARY:CRAVINGS (aut) + BURGERS BURGERS (aut) + CURSED AND CALLING (aut) (Uhrzeit prüfen)
+LOCATION:Arena
+DESCRIPTION: | Arena Wien - Dreiraum | Cravings Burgers Burgers Cursed And Calling  Vorverkauf/Presale € 17 (+ € 1 Fee) Abendkassa/Box-office tba.
+URL:https://arena.wien/Home/Programm-Detail/concert-id/48747
+END:VEVENT
+END:VCALENDAR
