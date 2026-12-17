@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//EventCrawler//EventCrawler//DE
 BEGIN:VEVENT
 UID:20261217-Arena-BUNTSPECHT-(aut)-*AUSVERKAUFT*@eventcrawler
-DTSTAMP:20261216T170250Z
+DTSTAMP:20261217T124925Z
 DTSTART:20261217T190000
 DTEND:20261217T235900
 SUMMARY:BUNTSPECHT (aut) *AUSVERKAUFT* (Uhrzeit prüfen)
 LOCATION:Arena
-DESCRIPTION: | Arena Wien - Große Halle | presented by SPOON AGENCY  Das Konzert ist AUSVERKAUFT !  
+DESCRIPTION: | Arena Wien - Große Halle | presented by SPOON AGENCY  Das Konzert ist ausverkauft!  19:00 Einlass 20:30 Beginn  
 URL:https://arena.wien/Home/Programm-Detail/concert-id/48429
 END:VEVENT
 END:VCALENDAR
