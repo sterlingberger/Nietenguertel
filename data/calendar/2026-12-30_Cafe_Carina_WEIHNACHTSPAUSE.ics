@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20261230-Cafe-Carina-WEIHNACHTSPAUSE@eventcrawler
+DTSTAMP:20261219T115035Z
+DTSTART:20261230T180000
+DTEND:20261230T235900
+SUMMARY:WEIHNACHTSPAUSE (Uhrzeit prüfen)
+LOCATION:Cafe Carina
+DESCRIPTION:WEIHNACHTSPAUSE Wir wünschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr! Wir Starten am 7.1.2027 mit dem Donnerjam ins neue Jahr      
+URL:https://www.cafe-carina.at/2020/events/weihnachtspause/
+END:VEVENT
+END:VCALENDAR
