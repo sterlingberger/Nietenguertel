@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270108-Arena-Arena-Büro-geschlossen@eventcrawler
+DTSTAMP:20261223T133302Z
+DTSTART:20270108T000000
+DTEND:20270108T235900
+SUMMARY:Arena Büro geschlossen (Uhrzeit prüfen)
+LOCATION:Arena
+DESCRIPTION: | Arena Wien - Gelände | Das Arena Büro ist von 23.12. bis 7.1. geschlossen!
+URL:https://arena.wien/Home/Programm-Detail/concert-id/48754
+END:VEVENT
+END:VCALENDAR
