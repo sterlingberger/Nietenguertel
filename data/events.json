@@ -551,17 +551,6 @@
   },
   {
     "Venue": "Cafe Carina",
-    "Date": "2026-12-23",
-    "Artist": "WEIHNACHTSPAUSE",
-    "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
-    "Link": "https://www.cafe-carina.at/2020/events/weihnachtspause/",
-    "Start": "2026-12-23T18:00:00",
-    "End": "2026-12-23T23:59:00",
-    "InfoShort": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0D...",
-    "IcsFileName": "2026-12-23_Cafe_Carina_WEIHNACHTSPAUSE.ics"
-  },
-  {
-    "Venue": "Cafe Carina",
     "Date": "2026-12-24",
     "Artist": "WEIHNACHTSPAUSE",
     "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
@@ -680,6 +669,17 @@
     "End": "2027-01-03T23:59:00",
     "InfoShort": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0D...",
     "IcsFileName": "2027-01-03_Cafe_Carina_WEIHNACHTSPAUSE.ics"
+  },
+  {
+    "Venue": "Cafe Carina",
+    "Date": "2027-01-04",
+    "Artist": "WEIHNACHTSPAUSE",
+    "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
+    "Link": "https://www.cafe-carina.at/2020/events/weihnachtspause/",
+    "Start": "2027-01-04T18:00:00",
+    "End": "2027-01-04T23:59:00",
+    "InfoShort": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0D...",
+    "IcsFileName": "2027-01-04_Cafe_Carina_WEIHNACHTSPAUSE.ics"
   },
   {
     "Venue": "WUK",
