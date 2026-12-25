@@ -177,17 +177,6 @@
   },
   {
     "Venue": "Viper Room",
-    "Date": "2026-12-24",
-    "Artist": "LEMMYS BIRTHDAY BASH",
-    "Info": "\nHappy Birthday, Lemmy!\n\nWie jedes Jahr wollen wir die Rocklegende geb\u00FChrend feiern, die vor 81 Jahren am 24.12. das Licht der Welt erblickte.\nDazu gibt es Dj Phil Sabbath\u2019s und DJ Iguana\u2019s feinste Rock- und Metalselection!\n\nNat\u00FCrlich wie jedes Jahr bei freiem Eintritt!\n\n",
-    "Link": "https://www.viper-room.at/events/lemmys-birthday-bash-26",
-    "Start": "2026-12-24T22:00:00",
-    "End": "2026-12-24T23:59:00",
-    "InfoShort": "\nHappy Birthday, Lemmy!\n\nWie jedes Jahr wollen wir die Rocklegende geb\u00FChrend feiern, die vor 81 Jahren am 24.12. das Licht der W...",
-    "IcsFileName": "2026-12-24_Viper_Room_LEMMYS_BIRTHDAY_BASH.ics"
-  },
-  {
-    "Venue": "Viper Room",
     "Date": "2026-12-25",
     "Artist": "ANTHEM",
     "Info": "\nWiens neuer Rock Club geht in die dritte Runde, und diesmal wird\u2019s weihnachtlich. Unser Christmas Special steht vor der T\u00FCr, denn die besten N\u00E4chte plant man nicht. Sie passieren.\nEin Song l\u00E4uft. Alle singen mit. Die Zeit vergeht \u2013 und pl\u00F6tzlich ist es morgens.\n\nGenau dieser Moment ist ANTHEM \u2013 Wiens neuer Rock Club.\n\nDu kennst diese Songs. Ein paar Takte und du bist wieder dort: auf einem Festival, auf einer Party oder vor der B\u00FChne deiner Lieblingsband \u2013 gemeinsam mit deinen Leuten.\nDie Songs von damals. Die N\u00E4chte von heute. Die Erinnerungen von morgen.\n\nRock, Metal, Punk \u0026 Alternative \u2013 jeden letzten Freitag im Viper Room.\n\nAn den Decks:\nFernando Dupree\nJD Dyslexia\n\n Gewinnspiel:\nWir laden dich und deine drei besten Freunde zur n\u00E4chsten ANTHEM-Nacht ein:\n Eintritt f\u00FCr euch alle\n VIP-Tisch\n Erste Runde aufs Haus\n Ein Erinnerungsst\u00FCck an den Abend\n Je ein kleines Geschenk\nSo bist du dabei:\nhttps://www.radio886.at/\u2026/Gew\u2026/anthem_viper_room_wien\u2026\n\n Viper Room\n Jeden letzten Freitag im Monat\n AK: 10\u20AC\n\n",
@@ -551,17 +540,6 @@
   },
   {
     "Venue": "Cafe Carina",
-    "Date": "2026-12-24",
-    "Artist": "WEIHNACHTSPAUSE",
-    "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
-    "Link": "https://www.cafe-carina.at/2020/events/weihnachtspause/",
-    "Start": "2026-12-24T18:00:00",
-    "End": "2026-12-24T23:59:00",
-    "InfoShort": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0D...",
-    "IcsFileName": "2026-12-24_Cafe_Carina_WEIHNACHTSPAUSE.ics"
-  },
-  {
-    "Venue": "Cafe Carina",
     "Date": "2026-12-25",
     "Artist": "WEIHNACHTSPAUSE",
     "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
@@ -680,6 +658,17 @@
     "End": "2027-01-04T23:59:00",
     "InfoShort": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0D...",
     "IcsFileName": "2027-01-04_Cafe_Carina_WEIHNACHTSPAUSE.ics"
+  },
+  {
+    "Venue": "Cafe Carina",
+    "Date": "2027-01-05",
+    "Artist": "WEIHNACHTSPAUSE",
+    "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
+    "Link": "https://www.cafe-carina.at/2020/events/weihnachtspause/",
+    "Start": "2027-01-05T18:00:00",
+    "End": "2027-01-05T23:59:00",
+    "InfoShort": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0D...",
+    "IcsFileName": "2027-01-05_Cafe_Carina_WEIHNACHTSPAUSE.ics"
   },
   {
     "Venue": "WUK",
