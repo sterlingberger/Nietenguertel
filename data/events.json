@@ -518,17 +518,6 @@
   },
   {
     "Venue": "Cafe Carina",
-    "Date": "2026-12-27",
-    "Artist": "WEIHNACHTSPAUSE",
-    "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
-    "Link": "https://www.cafe-carina.at/2020/events/weihnachtspause/",
-    "Start": "2026-12-27T18:00:00",
-    "End": "2026-12-27T23:59:00",
-    "InfoShort": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0D...",
-    "IcsFileName": "2026-12-27_Cafe_Carina_WEIHNACHTSPAUSE.ics"
-  },
-  {
-    "Venue": "Cafe Carina",
     "Date": "2026-12-28",
     "Artist": "WEIHNACHTSPAUSE",
     "Info": "WEIHNACHTSPAUSE\nWir w\u00FCnschen euch alle frohe Weihnachten und einen guten Rutsch ins neue Jahr!\nWir Starten am 7.1.2027 mit dem\u00A0Donnerjam ins neue Jahr\n\n\u00A0\n\n\u00A0",
@@ -647,6 +636,17 @@
     "End": "2027-01-07T23:59:00",
     "InfoShort": "DonnerJam\nBeim DonnerJam treffen sich RockmusikerInnen, grollende Riffs und bebende Rhythmen.\nF\u00FCr alle, die Rock nicht nur h\u00F6ren...",
     "IcsFileName": "2027-01-07_Cafe_Carina_DonnerJam.ics"
+  },
+  {
+    "Venue": "Cafe Carina",
+    "Date": "2027-01-08",
+    "Artist": "KINKYZIP \u002B Winter",
+    "Info": "KINKYZIP \u002B Winter\nKINKYZIP\n\n\u2013 pop for bad decisions.\n\nhttps://www.instagram.com/kinkyzip.mp3/\n\nWinter\n\nhttps://www.instagram.com/bestwinter.band/\n\n\u00A0",
+    "Link": "https://www.cafe-carina.at/2020/events/kinkyzip-winter/",
+    "Start": "2027-01-08T20:00:00",
+    "End": "2027-01-08T23:59:00",
+    "InfoShort": "KINKYZIP \u002B Winter\nKINKYZIP\n\n\u2013 pop for bad decisions.\n\nhttps://www.instagram.com/kinkyzip.mp3/\n\nWinter\n\nhttps://www.instagram.com...",
+    "IcsFileName": "2027-01-08_Cafe_Carina_KINKYZIP___Winter.ics"
   },
   {
     "Venue": "WUK",
