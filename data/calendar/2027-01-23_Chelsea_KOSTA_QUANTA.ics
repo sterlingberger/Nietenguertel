@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270123-Chelsea-KOSTA-QUANTA@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270123T180000
+DTEND:20270123T235900
+SUMMARY:KOSTA QUANTA (Uhrzeit prüfen)
+LOCATION:Chelsea
+DESCRIPTION: KOSTA QUANTA ist eine vierköpfige Austropop-Band aus Niederösterreich. Sie verbindet klassischen Austropop mit frischen Pop- sowie Rock-Elementen und präsentiert sowohl eigene Songs als auch die großen Austropop-Klassiker. Seit rund zwei Jahren steht Kosta Quanta auf der Bühne und konnte bereits zahlreiche Konzerte spielen\, unter anderem beim Wienliebe Festival 2026\, U4\,Szene Wien und mittlerweile auch in Bayern. Bei der Planet Festival Tour 2025/26 erreichte die Band den dritten Platz und stand im Rahmen des finalen Konzerts im Gasometer Wien auf der Bühne.    www.instagram.com/kosta__quanta www.facebook.com/p/Kosta-Quanta-61587482840695/
+URL:https://www.chelsea.co.at/concerts.php#concert_6818
+END:VEVENT
+END:VCALENDAR

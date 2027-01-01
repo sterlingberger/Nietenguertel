@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270203-Chelsea-JARED-JAMES-NICHOLS-(USA)@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270203T193000
+DTEND:20270203T235900
+SUMMARY:JARED JAMES NICHOLS (USA) (Uhrzeit prüfen)
+LOCATION:Chelsea
+DESCRIPTION:Doors: 19:30\, Show: 20:00   JARED JAMES NICHOLS was a small town Wisconsin kid\, hopping a fence with his caseless guitar to play alone for hours on the final stage Stevie Ray Vaughn ever graced. Now he’s a decade into a career that’s taken him millions of miles around the planet and made him a peer and jamming buddy of guitar gods like Buddy Guy\, Zakk Wylde\, Slash and Joe Perry.    www.jaredjamesnichols.com/   Tickets: www.oeticket.com/eventseries/jared-james-nichols-4262806/
+URL:https://www.chelsea.co.at/concerts.php#concert_6781
+END:VEVENT
+END:VCALENDAR

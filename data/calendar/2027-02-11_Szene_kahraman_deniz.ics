@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270211-Szene-kahraman-deniz@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270211T180000
+DTEND:20270211T235900
+SUMMARY:kahraman deniz (Uhrzeit prüfen)
+LOCATION:Szene
+DESCRIPTION:Die Show wurde abgesagt\, bereits gekaufte Tickets können bei der jeweiligen Vorverkaufsstelle retourniert werden.  *******  Mit Millionen Streams\, ausverkauften Konzerten und einer stetig wachsenden Fangemeinde zählt Kahraman Deniz zu den erfolgreichsten und einflussreichsten Künstlern der modernen türkischen Popmusik. Im Februar 2027 bringt der Singer-Songwriter seine unverwechselbare Mischung aus Pop\, Rock und emotionalem Songwriting endlich wieder live nach Deutschland und Österreich.  Seine Songs erzählen Geschichten über Liebe\, Hoffnung\, Verlust und das Leben – ehrlich\, nahbar und voller Gefühl. Genau diese Authentizität hat Kahraman Deniz in den vergangenen Jahren zu einem der beliebtesten Künstler der türkischen Musikszene gemacht. Hits wie „Suç Mahalli“\, „Beklediğin Gibi Değil“\, „Son Liman“ oder „Aşkın Enkazı“ erreichen regelmäßig Millionen von Hörerinnen und Hörern auf den Streaming-Plattformen und begeistern Fans weit über die Grenzen der Türkei hinaus.  Auf seiner kommenden Tour dürfen sich Besucher auf eine energiegeladene Live-Show freuen\, bei der große Hits\, emotionale Balladen und neue Songs zu einem besonderen Konzerterlebnis verschmelzen. Begleitet von seiner Band präsentiert Kahraman Deniz eine Show\, die musikalische Qualität mit einer intensiven Verbindung zum Publikum vereint.  Die Tour führt durch sechs Städte in Deutschland und Österreich und verspricht unvergessliche Konzertabende für alle Fans türkischer Popmusik.   
+URL:https://szene.wien/events/kahraman-deniz/
+END:VEVENT
+END:VCALENDAR

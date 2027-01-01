@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270114-Cafe-Carina-HIGH-PURPLE-Live@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270114T200000
+DTEND:20270114T235900
+SUMMARY:HIGH PURPLE Live (Uhrzeit prüfen)
+LOCATION:Cafe Carina
+DESCRIPTION:HIGH PURPLE live Eine Hommage an die legendären Mark II- und Mark III-Besetzungen von Deep Purple: Markanter 70s-Sound trifft auf erstklassige Vocals\, herausragende Chöre und virtuose Spielfreude. Seit 11 Jahren ist HIGH PURPLE eine feste Größe in der Deep-Purple-Tribute-Szene und versucht\, das authentische Gefühl der 70er-Jahre zurück auf die Bühne zu bringen.   https://www.facebook.com/HighPurpleMusic/ https://www.facebook.com/events/1883280686191645/  Alex Karlin – Gesang Mickey Rush – Gitarre\, Chor Walter Heginger – Orgel\, Keyboard\, Chor Peter Barborik – Schlagzeug\, Chor Robbie Noebauer – Bass
+URL:https://www.cafe-carina.at/2020/events/high-purple-live-429/
+END:VEVENT
+END:VCALENDAR

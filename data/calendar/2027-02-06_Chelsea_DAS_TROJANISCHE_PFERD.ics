@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270206-Chelsea-DAS-TROJANISCHE-PFERD@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270206T193000
+DTEND:20270206T235900
+SUMMARY:DAS TROJANISCHE PFERD (Uhrzeit prüfen)
+LOCATION:Chelsea
+DESCRIPTION:Doors: 19:30\, Start: 20:00  20 Jahre DAS TROJANISCHE PFERD   DAS TROJANISCHE PFERD steht seit 20 Jahren für herzhaften Chanson-Punk aus Wien. Mit Songs wie „Wien brennt“ oder „Es geht si aus“ haben sie sich einen unverwechselbaren Platz in der österreichischen Musiklandschaft erspielt. Die Band um den Schriftsteller Hubert Weinheimer ist berüchtigt für blutige Inbrunst als auch für feingliedrige Auswüchse. Anything can happen… An diesem Abend spielen Hubert & Hans\, die die Band 2007 gegründet haben als auch Judith\, die seit 2020 mit Hubert im Duo spielt: Aus zwei Duos wird ein Trio. Es kommt also zusammen\, was zusammen gehört & zudem gibt es auch kurze Gastauftritte von frühen Wegbegleiter:innen wie Parkwächter Harleklin und 1-2 weiteren Spezis der ersten Stunde… Besetzung: HUBERT WEINHEIMER – Gitarre & Gesang  JUDITH FILIMÓNOVA – Bass & Gesang HANS WAGNER – Cello & Gesang   www.dastrojanischepferd.org
+URL:https://www.chelsea.co.at/concerts.php#concert_6735
+END:VEVENT
+END:VCALENDAR

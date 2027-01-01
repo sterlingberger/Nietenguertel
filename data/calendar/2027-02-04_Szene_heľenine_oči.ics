@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270204-Szene-heľenine-oči@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270204T193000
+DTEND:20270204T235900
+SUMMARY:heľenine oči (Uhrzeit prüfen)
+LOCATION:Szene
+DESCRIPTION:HEĽENINE OČI – 8 FLAGS TOUR 2027 Eight countries. 21 shows. One band ready to blow the roof off. Heľenine Oči are hitting the road with their 8 FLAGS TOUR!  Get ready for a special club tour taking the band across eight countries\, bringing their energy\, humour\, and explosive live show straight to the clubs. Expect a 90-minute concert and an atmosphere best experienced up close and personal.  8 countries. 8 flags. 1 unforgettable tour. Tickets are on sale now — secure your spot before it’s too late!  HEĽENINE OČI – 8 FLAGS TOUR 2027 A club tour bringing eight countries together under one flag.   
+URL:https://szene.wien/events/helenine-oci/
+END:VEVENT
+END:VCALENDAR

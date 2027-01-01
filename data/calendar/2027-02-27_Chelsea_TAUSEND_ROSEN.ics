@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270227-Chelsea-TAUSEND-ROSEN@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270227T200000
+DTEND:20270227T235900
+SUMMARY:TAUSEND ROSEN (Uhrzeit prüfen)
+LOCATION:Chelsea
+DESCRIPTION:Doors: 20:00\; Show: 20:30   Kein Comeback. Nur heimkommen. Dort\, wo für uns alles angefangen hat. präsentiert von Radio 88.6    www.tausendrosen.com www.instagram.com/tausendrosenmusik/ www.facebook.com/tausendrosenmusik
+URL:https://www.chelsea.co.at/concerts.php#concert_6760
+END:VEVENT
+END:VCALENDAR

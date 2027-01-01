@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270228-Flucc-BOMBARGO@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270228T190000
+DTEND:20270228T230000
+SUMMARY:BOMBARGO (Uhrzeit prüfen)
+LOCATION:Flucc
+DESCRIPTION:@WANNE | Bombargo is a Canadian band of brothers known for their infectious blend of funk\, soul\, rock & roll\, unforgettable live performances\, and their mission of delivering "The Goodtime Guarantee™" wherever they go. From surfing on crowds (literally)\, hanging from the ceiling\, or planting seeds of gratitude\, there’s only one thing a Bombargo show can guarantee\, and that’s a Goodtime.  Fronted by Nathan Thoen and brother Anthony Thoen (guitar) alongside Spencer Chilliak (guitar)\, Sammy Lee Folkersen (bass)\, and Niall Cubbon (drums)\, Bombargo has built a reputation as one of Canada's most energetic and engaging live acts\, combining sing-along anthems\, rich harmonies\, and groove-driven musicianship into a show that leaves audiences dancing long after the final encore.  BOMBARGO - Support: TBA 25€ 
+URL:https://flucc.at/events/UWkx7Z-bombargo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EventCrawler//EventCrawler//DE
+BEGIN:VEVENT
+UID:20270224-Flucc-ROMES-(CAN)-@-Flucc-Wanne@eventcrawler
+DTSTAMP:20270101T145058Z
+DTSTART:20270224T193000
+DTEND:20270224T234500
+SUMMARY:ROMES (CAN) @ Flucc Wanne (Uhrzeit prüfen)
+LOCATION:Flucc
+DESCRIPTION:@WANNE | Nach ihrer gefeierten\, ausverkauften Debütshow 2026 ist das Electronic-Rock-Duo ROMES aus Toronto zurück in Wien! Mit ihrer selbst geprägten Genre-Bezeichnung „Punktronic" verschmelzen die beiden elektronischen Schmutz mit analogem Chaos und schöpfen dabei aus Einflüssen von 90s Grunge und Electro bis hin zu Industrial und Dance-Punk.Wie das Distorted Sound Magazine schreibt\, liegt ROMES „irgendwo zwischen The Prodigy\, Nine Inch Nails und Pendulum" und treffe „den Punkt zwischen Nostalgie und Gegenwart so perfekt\, dass es einen sofort ansteckt“.  Support: TBA Headliner: ROMES 26\,88 € 
+URL:https://flucc.at/events/EhnJ9B-romes-can-flucc-wanne/
+END:VEVENT
+END:VCALENDAR
